@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+}
+
+input, textarea, select, button {
+  font-family: inherit;
+}
+
+/* Custom classes for beautiful UI */
+.form-container {
+  @apply bg-white p-8 rounded-xl shadow-lg w-96 border border-blue-200;
+}
+.form-title {
+  @apply text-3xl font-bold mb-6 text-center text-blue-700;
+}
+.btn-primary {
+  @apply w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition duration-200 shadow;
+}
+.btn-secondary {
+  @apply w-full bg-gray-400 text-white py-2 rounded hover:bg-gray-500 transition duration-200 shadow;
+}
+
+/* Dashboard enhancements */
+.dashboard-header {
+  @apply flex justify-between items-center mb-4;
+}
+.dashboard-title {
+  @apply text-2xl font-bold text-blue-700;
+}
+.dashboard-logout {
+  @apply bg-red-500 text-white px-4 py-2 rounded hover:bg-red-600 transition duration-200 shadow;
+}
+
+/* Task list enhancements */
+.task-list {
+  @apply bg-white rounded-xl shadow p-4 mb-4 border border-blue-100;
+}
+.task-item {
+  @apply flex justify-between items-center border-b py-2;
+}
+.task-edit {
+  @apply bg-yellow-500 text-white px-2 py-1 rounded hover:bg-yellow-600 transition duration-200 shadow;
+}
+.task-delete {
+  @apply bg-red-500 text-white px-2 py-1 rounded hover:bg-red-600 transition duration-200 shadow;
+}
